@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-clinical-50: #f0f9ff;
+  --color-clinical-100: #e0f2fe;
+  --color-clinical-200: #bae6fd;
+  --color-clinical-300: #7dd3fc;
+  --color-clinical-400: #38bdf8;
+  --color-clinical-500: #0ea5e9;
+  --color-clinical-600: #0284c7;
+  --color-clinical-700: #0369a1;
+  --color-clinical-800: #075985;
+  --color-clinical-900: #0c4a6e;
+  --color-clinical-950: #082f49;
+
+  --color-medical-50: #f0fdfa;
+  --color-medical-100: #ccfbf1;
+  --color-medical-200: #99f6e4;
+  --color-medical-300: #5eead4;
+  --color-medical-400: #2dd4bf;
+  --color-medical-500: #14b8a6;
+  --color-medical-600: #0d9488;
+  --color-medical-700: #0f766e;
+  --color-medical-800: #115e59;
+  --color-medical-900: #134e4a;
+  --color-medical-950: #042f2e;
+
+  --color-neutralClinical-50: #f8fafc;
+  --color-neutralClinical-100: #f1f5f9;
+  --color-neutralClinical-200: #e2e8f0;
+  --color-neutralClinical-300: #cbd5e1;
+  --color-neutralClinical-400: #94a3b8;
+  --color-neutralClinical-500: #64748b;
+  --color-neutralClinical-600: #475569;
+  --color-neutralClinical-700: #334155;
+  --color-neutralClinical-800: #1e293b;
+  --color-neutralClinical-900: #0f172a;
+  --color-neutralClinical-950: #020617;
+}
+
+body {
+  background-color: var(--color-neutralClinical-50);
+  color: var(--color-neutralClinical-900);
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom premium scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Pulse animation for AI suggestion border */
+@keyframes border-pulse {
+  0%, 100% {
+    border-color: rgba(14, 165, 233, 0.4);
+    box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.2);
+  }
+  50% {
+    border-color: rgba(20, 184, 166, 0.8);
+    box-shadow: 0 0 12px 2px rgba(20, 184, 166, 0.25);
+  }
+}
+
+.animate-border-pulse {
+  animation: border-pulse 3s infinite ease-in-out;
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
