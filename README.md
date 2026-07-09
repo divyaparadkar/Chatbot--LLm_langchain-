@@ -35,13 +35,13 @@ Below is the execution flow of the AegisCRM LangGraph agent when a user provides
 
 ```mermaid
 graph TD
-    START([START]) --> AgentNode[Agent Node: Query LLM / Simulator]
-    AgentNode --> Decision{Has Staged Tool Calls?}
+    START([START]) --> AgentNode["Agent Node: Query LLM / Simulator"]
+    AgentNode --> Decision{"Has Staged Tool Calls?"}
     
-    Decision -- Yes --> ActionNode[Action Node: Mutate Form State & Trigger Highlights]
+    Decision -- "Yes" --> ActionNode["Action Node: Mutate Form State & Trigger Highlights"]
     ActionNode --> Decision
     
-    Decision -- No --> END([END: Render AI Response & Submit Form])
+    Decision -- "No" --> END(["END: Render AI Response & Submit Form"])
 ```
 
 ### Supported Tools / Function Declarations
